@@ -6,3 +6,14 @@
 
          - Ships can be placed anywhere inside the 10x10 board
          - Orientation of the ships can be specified
+
+#3 (Francisco) - As a player, I want the computer's ships locations to be randomized so that each game is unique.
+     
+         conversation:
+         - location coordinate of each ship will be randomized
+         - orientation of ships will be randomized
+         
+         confirmation:
+         - check that all placements are legal on the board
+         - check that none of the ships overlap
+
