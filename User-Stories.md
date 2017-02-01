@@ -2,18 +2,31 @@
 
          - GSON will be used to converte to/from java objects
 
-#2 (Hunter) - As a user, I want to be able to place ships on the game-board so that I can properly play the game
+#2 (Hunter) - As a user, I want to be able to place ships on the game-board so that I can properly play the game.
 
          - Ships can be placed anywhere inside the 10x10 board
          - Orientation of the ships can be specified
 
 #3 (Francisco) - As a player, I want the computer's ships locations to be randomized so that each game is unique.
      
-         conversation:
-         - location coordinate of each ship will be randomized
-         - orientation of ships will be randomized
+         Conversation:
+         - location coordinate of each ship will be randomized.
+         - orientation of ships will be randomized.
          
-         confirmation:
-         - check that all placements are legal on the board
-         - check that none of the ships overlap
+         Confirmation:
+         - Check that all placements are legal on the board.
+         - Check that none of the ships overlap.
+
+#4 (Will) - As a user, I want to be able to fire at a specific location, so that I can progress in the game.
+         
+         Conversation:
+         - User specifies a row and column to fire at the opposing player's ships.
+         - If the user hits an enemy’s ship, then a red square should be displayed on the board at the fire location. 
+         - If the user misses an enemy’s ship, then a red square should be displayed on the board at the fire location. 
+
+         Confirmation:
+         - Check that the column and row specified by the user should match what is displayed on the board. 
+         - Check whether or not the fire location hit a ship and display the corresponding square color on the board. 
+
+
 
