@@ -17,7 +17,7 @@
          - Check that all placements are legal on the board.
          - Check that none of the ships overlap.
 
-#4 (Will) - As a user, I want to be able to fire at a specific location, so that I can progress in the game.
+#4 (Will) - As a user, I want to be able to fire at ships, so that I can progress in the game.
          
          Conversation:
          - User specifies a row and column to fire at the opposing player's ships.
