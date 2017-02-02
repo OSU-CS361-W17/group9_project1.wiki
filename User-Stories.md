@@ -1,14 +1,26 @@
-#1 (Ethan) - As a developer, I want to be able to exchange the game model using JSON so that a browser-server communication scheme can be used.
-
+## Ethan 
+         Card:
+         - As a user, I want to be able to start a battleship game so that I can play the computer.
+         
+         Conversation:
          - GSON will be used to converte to/from java objects
+         
+         Confirmation:
 
-#2 (Hunter) - As a user, I want to be able to place ships on the game-board so that I can properly play the game.
+## Hunter
+         Card:
+         - As a user, I want to be able to place ships on the game-board so that I can properly play the game.
 
-         - Ships can be placed anywhere inside the 10x10 board
-         - Orientation of the ships can be specified
+         Conversation:
+         - Ships can be placed anywhere inside the 10x10 board.
+         - Orientation of the ships can be specified.
 
-#3 (Francisco) - As a player, I want the computer's ships locations to be randomized so that each game is unique.
-     
+         Confirmation:
+
+## Francisco 
+         Card: 
+         - As a player, I want the computer's ships locations to be randomized so that each game is unique.
+
          Conversation:
          - location coordinate of each ship will be randomized.
          - orientation of ships will be randomized.
@@ -17,7 +29,9 @@
          - Check that all placements are legal on the board.
          - Check that none of the ships overlap.
 
-#4 (Will) - As a user, I want to be able to fire at ships, so that I can progress in the game.
+## Will
+         Card: 
+         - As a user, I want to be able to fire at ships so that I can progress in the game.
          
          Conversation:
          - User specifies a row and column to fire at the opposing player's ships.
