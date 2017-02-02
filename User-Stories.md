@@ -37,10 +37,12 @@
          - User specifies a row and column to fire at the opposing player's ships.
          - If the user hits an enemy’s ship, then a red square should be displayed on the board at the fire location. 
          - If the user misses an enemy’s ship, then a red square should be displayed on the board at the fire location. 
-
+         - Have the computer fire at the players board randomly each time the player fires.
+ 
          Confirmation:
          - Check that the column and row specified by the user should match what is displayed on the board. 
          - Check whether or not the fire location hit a ship and display the corresponding square color on the board. 
-
+         - Check that the computer doesn't fire at the same location multiple times. 
+ 
 
 
