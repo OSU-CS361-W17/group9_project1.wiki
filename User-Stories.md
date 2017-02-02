@@ -3,9 +3,13 @@
          - As a user, I want to be able to start a battleship game so that I can play the computer.
          
          Conversation:
-         - GSON will be used to converte to/from java objects
+         - GSON will be used to convert to/from java objects
+         - Need a model for battleships
+         - Need a game model
          
          Confirmation:
+         - Test to make sure the default model, when converted to JSON, matches the class example
+         - Test battleship model initialization (passing start coord, end coord, and length)
 
 ## Hunter
          Card:
