@@ -1,6 +1,6 @@
 ## Ethan 
          Card:
-         - As a user, I want to be able to start a battleship game so that I can play the computer.
+         - As a player, I want to be able to start a battleship game so that I can play the computer.
          
          Conversation:
          - GSON will be used to convert to/from java objects
@@ -13,17 +13,19 @@
 
 ## Hunter
          Card:
-         - As a user, I want to be able to place ships on the game-board so that I can properly play the game.
+         - As a player, I want to be able to place ships on the game-board so that I can properly play the game.
 
          Conversation:
          - Ships can be placed anywhere inside the 10x10 board.
          - Orientation of the ships can be specified.
 
          Confirmation:
+         - Test to make sure the ship wont be out of bounds
+         - Test to make sure the ship wont overlap with another ship
 
 ## Francisco 
          Card: 
-         - As a player, I want the game to finish once someone has hit all their opponents ships so that the game is able   to end.
+         - As a player, I want the game to reset once someone has hit all their opponents ships so that I can continue playing.
 
          Conversation:
          - read the length of the hits array to check that all locations are hit
@@ -37,12 +39,12 @@
 
 ## Will
          Card: 
-         - As a user, I want to be able to fire at ships so that I can progress in the game.
+         - As a player, I want to be able to fire at ships so that I can progress in the game.
          
          Conversation:
          - User specifies a row and column to fire at the opposing player's ships.
          - If the user hits an enemy’s ship, then a red square should be displayed on the board at the fire location. 
-         - If the user misses an enemy’s ship, then a red square should be displayed on the board at the fire location. 
+         - If the player misses an enemy’s ship, then a red square should be displayed on the board at the fire location. 
          - Have the computer fire at the players board randomly each time the player fires.
  
          Confirmation:
