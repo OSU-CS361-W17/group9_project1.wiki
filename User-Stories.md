@@ -20,8 +20,8 @@
          - Orientation of the ships can be specified.
 
          Confirmation:
-         - Test to make sure the ship wont be out of bounds
-         - Test to make sure the ship wont overlap with another ship
+         - Test to make sure the ship won't be out of bounds
+         - Test to make sure the ship won't overlap with another ship
 
 ## Francisco 
          Card: 
@@ -31,10 +31,9 @@
          - read the length of the hits array to check that all locations are hit
          - will check after each successful hit to end the game as soon as possible
 
-         
          Confirmation:
          - Check that game only ends once all opponent ship locations have being hit
-         - check that the game is reset after ending the game
+         - Check that the game is reset after ending the game
 
 
 ## Will
