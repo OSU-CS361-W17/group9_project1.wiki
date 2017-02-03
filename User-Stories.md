@@ -34,7 +34,7 @@
          
          Confirmation:
          - Check that game only ends once all opponent ship locations have being hit
-         - check that the game is no longer playable after ending the game
+         - check that the game is reset after ending the game
 
 
 ## Will
