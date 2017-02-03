@@ -23,15 +23,17 @@
 
 ## Francisco 
          Card: 
-         - As a player, I want the computer's ships locations to be randomized so that each game is unique.
+         - As a player, I want the game to finish once someone has hit all their opponents ships so that the game is able   to end.
 
          Conversation:
-         - location coordinate of each ship will be randomized.
-         - orientation of ships will be randomized.
+         - read the length of the hits array to check that all locations are hit
+         - will check after each successful hit to end the game as soon as possible
+
          
          Confirmation:
-         - Check that all placements are legal on the board.
-         - Check that none of the ships overlap.
+         - Check that game only ends once all opponent ship locations have being hit
+         - check that the game is no longer playable after ending the game
+
 
 ## Will
          Card: 
