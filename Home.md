@@ -1,1 +1,1 @@
-Welcome to the group9_project1 wiki!
+Our tests for the user stories are included in TestMain.java with any other corresponding test code. There is also a file to test placing ships randomly which was an extra feature that Francisco implemented in addition to his user story.
