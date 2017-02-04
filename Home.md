@@ -1,1 +1,3 @@
-Our tests for the user stories are included in TestMain.java with any other corresponding test code. There is also a file to test placing ships randomly which was an extra feature that Francisco implemented in addition to his user story. We have created another page on our wiki with all of the user stories. 
+Our tests for the user stories are included in TestMain.java with any other corresponding test code. There is also a file to test placing ships randomly which was an extra feature that Francisco implemented in addition to his user story. It is also worth noting that we created extra issues for things other than our user stories, but we added our user stories as feature issues as well. 
+
+We have created another page on our wiki with all of the user stories. 
